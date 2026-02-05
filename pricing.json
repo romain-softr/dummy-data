@@ -1,0 +1,48 @@
+{
+  "models": {
+    "claude-3-5-haiku-20241022": {
+      "input": 0.80,
+      "output": 4.00,
+      "cache_write": 1.00,
+      "cache_read": 0.08
+    },
+    "claude-3-5-sonnet-20241022": {
+      "input": 3.00,
+      "output": 15.00,
+      "cache_write": 3.75,
+      "cache_read": 0.30
+    },
+    "claude-3-7-sonnet-20250219": {
+      "input": 3.00,
+      "output": 15.00,
+      "cache_write": 3.75,
+      "cache_read": 0.30
+    },
+    "claude-sonnet-4-20250514": {
+      "input": 3.00,
+      "output": 15.00,
+      "cache_write": 3.75,
+      "cache_read": 0.30
+    },
+    "claude-opus-4-20250514": {
+      "input": 15.00,
+      "output": 75.00,
+      "cache_write": 18.75,
+      "cache_read": 1.50
+    },
+    "claude-3-opus-20240229": {
+      "input": 15.00,
+      "output": 75.00,
+      "cache_write": 18.75,
+      "cache_read": 1.50
+    }
+  },
+  "aliases": {
+    "claude-3-5-haiku-latest": "claude-3-5-haiku-20241022",
+    "claude-3-5-sonnet-latest": "claude-3-5-sonnet-20241022",
+    "claude-3-7-sonnet-latest": "claude-3-7-sonnet-20250219",
+    "claude-sonnet-4-latest": "claude-sonnet-4-20250514",
+    "claude-opus-4-latest": "claude-opus-4-20250514"
+  },
+  "_comment": "All prices in USD per million tokens"
+}
